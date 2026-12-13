@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Siddeshkushal
 - 👀 I’m interested in programing
-- 🌱 I’m currently learning java
+- 🌱 I’m currently learning python
 - 📫 How to reach me by email or my  contact number 6361170021
 
 <!---
